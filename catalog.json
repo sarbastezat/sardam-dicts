@@ -2,23 +2,51 @@
   "dictionaries": [
     {
       "name": "ئینگلیزی",
+      "flag": "EN",
       "size": "48 MB",
       "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/english.bin"
     },
     {
       "name": "عەرەبی",
+      "flag": "IQ",
       "size": "35 MB",
       "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/arabic.bin"
     },
     {
       "name": "فارسی",
+      "flag": "FA",
       "size": "36 MB",
       "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/farsi.bin"
     },
     {
+      "name": "تورکی",
+      "flag": "TR",
+      "size": "40 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/turkey.bin"
+    },
+    {
       "name": "ئەڵمانی",
+      "flag": "DE",
       "size": "49 MB",
       "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/germany.bin"
+    },
+    {
+      "name": "فەڕەنسی",
+      "flag": "FR",
+      "size": "40 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/french.bin"
+    },
+    {
+      "name": "ڕووسی",
+      "flag": "RU",
+      "size": "40 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/russia.bin"
+    },
+    {
+      "name": "سویدی",
+      "flag": "SV",
+      "size": "40 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/sweden.bin"
     }
   ]
 }
