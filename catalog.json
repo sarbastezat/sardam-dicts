@@ -1,0 +1,24 @@
+{
+  "dictionaries": [
+    {
+      "name": "ئینگلیزی",
+      "size": "48 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/english.bin"
+    },
+    {
+      "name": "عەرەبی",
+      "size": "35 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/arabic.bin"
+    },
+    {
+      "name": "فارسی",
+      "size": "36 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/farsi.bin"
+    },
+    {
+      "name": "ئەڵمانی",
+      "size": "49 MB",
+      "url": "https://github.com/sarbastezat/sardam-dicts/releases/download/v1/germany.bin"
+    }
+  ]
+}
